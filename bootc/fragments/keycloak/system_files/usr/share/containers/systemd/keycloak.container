@@ -6,7 +6,7 @@ ConditionPathExists=/etc/doppler.env
 
 [Container]
 # renovate: tag=latest
-Image=ghcr.io/smlloyd/keycloak-crdb@sha256:dc60b0b669759f70d6685c49cec3dbf2dedd549ed7428e7164c4178ea3e75e30
+Image=ghcr.io/smlloyd/keycloak-crdb@sha256:745b529db90b1541225c8ff14b5408b282a09f9ce2e2ac87227c75197d5b4f3e
 GlobalArgs=--storage-opt=additionalimagestore=/usr/lib/bootc/storage
 ContainerName=keycloak
 UserNS=auto
