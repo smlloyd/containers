@@ -1,4 +1,4 @@
-ARG KC_VERSION=26.8.2
+ARG KC_VERSION=26.8.3
 
 FROM quay.io/phasetwo/keycloak-crdb:${KC_VERSION} AS builder
 
