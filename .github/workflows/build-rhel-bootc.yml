@@ -181,7 +181,7 @@ jobs:
     # The builder image (bootc-builder/) has the container tools and
     # subscription-manager preinstalled.
     container:
-      image: ghcr.io/smlloyd/bootc-builder:latest@sha256:1a9eac1af40eb2aacf717074b68a2b4f386f79022456e5817d8812985492c74f
+      image: ghcr.io/smlloyd/bootc-builder:latest@sha256:cf59928dcd7a205240c51b33f4b92a7cdd26be68eb1100e86867d587f16cf00f
       options: --privileged -v /var/lib/containers:/var/lib/containers
 
     steps:
