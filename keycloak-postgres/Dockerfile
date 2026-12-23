@@ -1,4 +1,4 @@
-ARG KC_VERSION=latest@sha256:787cf57bff6f1b363a17e15bb87e08b9807159c67c22dc643cf794b740157504
+ARG KC_VERSION=latest@sha256:d6fa62cdbf02f731d58ecc23d26dc90d3696a7bd839d6452189ad19b454bb165
 
 FROM quay.io/keycloak/keycloak:${KC_VERSION} AS builder
 
