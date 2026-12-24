@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora:45@sha256:074216df519cc535eb1e659be3c9a3f9286f5d178c87bc28f2e366de364261aa
+FROM registry.fedoraproject.org/fedora:45@sha256:eb6cfbd441875644bd3f8df8e43347a667753268b42e856441b271c4c2748e43
 
 RUN dnf -y install podman buildah skopeo subscription-manager && \
     dnf clean all
